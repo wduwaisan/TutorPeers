@@ -3,7 +3,7 @@ import java.time.LocalDateTime;
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 
-/** BR-06 starter test. It FAILS on purpose: this is the first red step of the Day 2 guided cycle. */
+/** BR-06: Tests for late cancellation and the 4-hour boundary. */
 class SessionRulesTest {
 
     @Test
